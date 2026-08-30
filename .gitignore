@@ -1,0 +1,27 @@
+# React
+node_modules/
+dist/
+build/
+.env
+.env.*
+
+# Spring Boot / Maven
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot configuration
+SmartLaundrySystem/src/main/resources/application.properties

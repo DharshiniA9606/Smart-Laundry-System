@@ -1,0 +1,28 @@
+.sidebar{
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: #1e293b;
+    overflow-y: auto;
+}
+
+.sidebar a{
+
+    color:white;
+    padding:15px;
+    margin-bottom:8px;
+    border-radius:8px;
+    display:flex;
+    gap:10px;
+    align-items:center;
+
+}
+
+.sidebar a:hover,
+.sidebar .active{
+
+    background:#2563EB;
+
+}

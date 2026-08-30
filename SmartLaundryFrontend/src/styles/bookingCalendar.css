@@ -1,0 +1,51 @@
+.fc{
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+.fc-toolbar-title{
+
+    font-size:30px !important;
+
+    color:#1e293b;
+
+    font-weight:700;
+
+}
+
+.fc-button{
+
+    background:#2563eb !important;
+
+    border:none !important;
+
+    border-radius:8px !important;
+
+}
+
+.fc-button:hover{
+
+    background:#1d4ed8 !important;
+
+}
+
+.fc-daygrid-event{
+
+    border:none !important;
+
+    border-radius:6px;
+
+    padding:3px 6px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+}
+
+.fc-day-today{
+
+    background:#eef6ff !important;
+
+}

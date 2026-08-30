@@ -1,0 +1,90 @@
+.notification-container{
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+.notification-card{
+
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+.notification-card.unread{
+
+    border-left:6px solid #2563EB;
+
+}
+
+.notification-card.read{
+
+    opacity:.7;
+
+}
+
+.notification-card h4{
+
+    margin-bottom:10px;
+
+}
+
+.notification-card p{
+
+    color:#555;
+    margin-bottom:15px;
+
+}
+
+.notification-card button{
+
+    background:#2563EB;
+    color:white;
+    border:none;
+    padding:8px 16px;
+    border-radius:8px;
+    cursor:pointer;
+
+}
+
+.notification-card button:hover{
+
+    background:#1D4ED8;
+
+}.notification-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(340px,1fr));
+    gap:20px;
+
+}
+
+.notification-card{
+
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.notification-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+
+}
+
+.notification-card p{
+
+    color:#555;
+    line-height:1.6;
+    margin-bottom:20px;
+
+}
